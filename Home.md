@@ -1,11 +1,12 @@
 **Estudiantes:** Steven Vargas B78013 Eyleen Quiros B76084
 
-**Descripción del Proyecto**
+# **Descripción del Proyecto**
 
 En este trabajo se modifico un servidor FTP que tiene la capacidad de registrar nuevos usuarios y crearles una carpeta propia, que también permite a aquellos usuarios que ya se encuentran registrados tener acceso a la carpeta y a los archivos que se encuentran guardados en el servidor, así como almacenar nuevos archivos en su carpeta asociada. También se cuenta con un cliente FTP modificado, que le permite conectarse al servidor ingresando sus credenciales, registradas por el administrado. El cliente tiene acceso a su carpeta asociada, puede enviar nuevos archivos y obtener los que ya se encuentran guardados. Además, el cliente se encuentra asociado a una carpeta en su computadora y cuando esta sufra un cambio, estos serán reflejados en el servidor. Tanto para el servidor como para el cliente los archivos que envíen y reciban se van a encontrar encriptados por lo que ellos serán los encargados de encriptar y descencriptar.
 
 
-**Objetivos**
+
+# **Objetivos**
 
 Modificar un servidor FTP que pueda encriptar y desencriptar texto para guardar y enviar sus archivos 
 
@@ -14,7 +15,8 @@ Modificar un cliente FTP con acceso al servidor para enviar y obtener archivos e
 Comprobar en el cliente si los archivos de la carpeta asociada en su computadora ha sido modificada, para mantenerlos actualizados en el servidor.
 
 
-**Referencias**
+
+# **Referencias**
 
 Para manejo de sockets en cliente y servidor: https://www.baeldung.com/a-guide-to-java-sockets
 
