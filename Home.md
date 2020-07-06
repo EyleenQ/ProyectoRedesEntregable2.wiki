@@ -29,3 +29,5 @@ Para el uso del JTree que permite mostrar los archivos presentes del lado del se
 Para encriptar y desencriptar texto http://chuwiki.chuidiang.org/index.php?title=Encriptacion_con_Java y https://www.albertcoronado.com/2019/05/15/encriptar-y-desencriptar-datos-en-java/
 
 Para comprobar cambios en la carpeta  
+
+Para minimizar a la bandeja las ventanas https://docs.oracle.com/javase/tutorial/uiswing/misc/systemtray.html
