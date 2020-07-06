@@ -20,14 +20,10 @@ Para transferencia de archivos por sockets: https://aprenderaprogramar.com/foros
 
 Para acceso a las carpetas ubicadas en el servidor: https://www.campusmvp.es/recursos/post/java-como-listar-filtrar-y-obtener-informacion-de-carpetas-y-archivos.aspx
 
-Para el "filechooser" que permite seleccionar el directorio donde se va a guardar el archivo: https://www.rgagnon.com/javadetails/java-0370.html
-
 Para conectar y accesar a la base de datos: proyectos previos propios
-
-Para el uso del JTree que permite mostrar los archivos presentes del lado del servidor https://docs.oracle.com/javase/tutorial/uiswing/components/tree.html
 
 Para encriptar y desencriptar texto http://chuwiki.chuidiang.org/index.php?title=Encriptacion_con_Java y https://www.albertcoronado.com/2019/05/15/encriptar-y-desencriptar-datos-en-java/
 
 Para comprobar cambios en los archivos de la carpeta: https://www.rgagnon.com/javadetails/java-0490.html  
 
-Para minimizar a la bandeja las ventanas: https://docs.oracle.com/javase/tutorial/uiswing/misc/systemtray.html
+Para minimizar a la bandeja del sistema las ventanas: https://docs.oracle.com/javase/tutorial/uiswing/misc/systemtray.html
