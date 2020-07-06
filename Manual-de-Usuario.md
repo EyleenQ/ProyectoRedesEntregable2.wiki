@@ -21,7 +21,7 @@ Como Usuario
 
 La vista cuenta con cuatro espacios para ingresar información, un botón para conectar, un sección para ver los archivos locales con un botón para enviar el archivo, una sección para ver los archivos ubicados en el servidor con un botón para obtener uno de esos archivos.
 
-![Interfaz Cliente](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/FTP1.JPG)
+![Interfaz Cliente](https://github.com/EyleenQ/ProyectoRedesEntregable2/blob/master/FTP1.JPG)
 
 1.Inicia sesión
 
