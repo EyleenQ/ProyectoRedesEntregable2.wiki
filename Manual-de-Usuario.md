@@ -57,15 +57,15 @@ Utilizando la información previa, se instalan las herramientas. Una vez están 
 
 ![Pasos para clonar](https://github.com/EyleenQ/ProyectoRedesEntregable2/blob/master/Imagenes/Clonar.png)
 
-2. En el campo que dice Url del repositorio se ingresa https://github.com/EyleenQ/ProyectoRedesEntregable1.git	
+2. En el campo que dice Url del repositorio se ingresa https://github.com/EyleenQ/ProyectoRedesEntregable2.git	
 
 3. En los campo para usuario y clave se ingresar las credenciales correctas.
 
-![Ingreso de credenciales y repositorio](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/Imagenes/clon.PNG)
+![Ingreso de credenciales y repositorio](https://github.com/EyleenQ/ProyectoRedesEntregable2/blob/master/Imagenes/clon.PNG)
 
 4. Después dar clic al botón de siguiente y se debe seleccionar la casilla que dice master.
 
-![Selección del master](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/Imagenes/master.PNG)
+![Selección del master](https://github.com/EyleenQ/ProyectoRedesEntregable2/blob/master/Imagenes/master.png)
 
 ## Instalar Proyecto
 
@@ -76,7 +76,7 @@ Utilizando la información previa, se instalan las herramientas. Una vez están 
 * Colocarse en la raíz del proyecto.
 * Seleccionar click derecho sobre el proyecto>Build.
 
-![Imagen ejecutar con Build](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/Imagenes/Run.png)
+![Imagen ejecutar con Build](https://github.com/EyleenQ/ProyectoRedesEntregable2/blob/master/Imagenes/Run.png)
 
 ## Setup Base de datos
 
@@ -93,7 +93,7 @@ Cuando todos los requerimientos estén instalados y listos, se podrá ejecutar l
 
 3. Seleccionar el botón de Run
 
-![Imagen ejecutar con Run](https://github.com/EyleenQ/ProyectoRedesEntregable1/blob/master/Imagenes/Run.png)
+![Imagen ejecutar con Run](https://github.com/EyleenQ/ProyectoRedesEntregable2/blob/master/Imagenes/Run.png)
 
 ## Resultados
 
