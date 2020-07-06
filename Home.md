@@ -10,7 +10,7 @@ Modificar un servidor FTP que pueda encriptar y desencriptar texto para guardar 
 
 Modificar un cliente FTP con acceso al servidor para enviar y obtener archivos encriptados.
 
-***Comprobar en el cliente si la carpeta asociada en su computadora ha sido modificada, para mantener actualizados sus archivos.
+Comprobar en el cliente si los archivos de la carpeta asociada en su computadora ha sido modificada, para mantenerlos actualizados en el servidor.
 
 Referencias
 
@@ -28,6 +28,6 @@ Para el uso del JTree que permite mostrar los archivos presentes del lado del se
 
 Para encriptar y desencriptar texto http://chuwiki.chuidiang.org/index.php?title=Encriptacion_con_Java y https://www.albertcoronado.com/2019/05/15/encriptar-y-desencriptar-datos-en-java/
 
-Para comprobar cambios en la carpeta  
+Para comprobar cambios en los archivos de la carpeta: https://www.rgagnon.com/javadetails/java-0490.html  
 
-Para minimizar a la bandeja las ventanas https://docs.oracle.com/javase/tutorial/uiswing/misc/systemtray.html
+Para minimizar a la bandeja las ventanas: https://docs.oracle.com/javase/tutorial/uiswing/misc/systemtray.html
