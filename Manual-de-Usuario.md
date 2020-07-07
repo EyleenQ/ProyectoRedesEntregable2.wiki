@@ -55,7 +55,9 @@ Para volver a mostrar la ventana que se minimizo se debe seleccionar con clic de
 
 ![Icono de flor en la bandeja del sistema](https://github.com/EyleenQ/ProyectoRedesEntregable2/blob/master/Imagenes/icono.png)
 
-Donde aparecerá la opción de "Abrir" y "Salir"
+Donde aparecerá la opción de "Abrir" y "Salir", también aparecerá otra palabra que puede ser "Servidor" o "Cliente", que indican el proyecto que se esta ejecutando y sobre el cual tendrán efecto las otras dos opciones.
+
+![Opciones "Abrir" y "Salir"](https://github.com/EyleenQ/ProyectoRedesEntregable2/blob/master/Imagenes/opciones.png)
 
 * Seleccionar "Abrir" para volver a mostrar la ventana.
 * Seleccionar "Salir" y se cerrara el proyecto que se este ejecutando.
