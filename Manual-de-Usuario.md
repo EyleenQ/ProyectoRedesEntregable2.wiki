@@ -17,13 +17,21 @@ La vista cuenta con dos secciones para ingresar datos y un botón.
 
 Una vez ingresado los datos selecciona el botón para registrar al nuevo usuario.
 
+La carpeta del nuevo usuario registrado se creara en la carpeta "Archivos" ubicada en la raíz del proyecto y que se muestra en la siguiente imagen:
+
+![Carpeta Archivos](https://github.com/EyleenQ/ProyectoRedesEntregable2/blob/master/Imagenes/localizacion.PNG)
+
 Como Usuario
 
-La vista cuenta con cuatro espacios para ingresar información, un botón para conectar, un sección para ver los archivos locales con un botón para enviar el archivo, una sección para ver los archivos ubicados en el servidor con un botón para obtener uno de esos archivos.
+La vista cuenta con cuatro espacios para ingresar información, un botón para conectar.
 
 ![Interfaz Cliente](https://github.com/EyleenQ/ProyectoRedesEntregable2/blob/master/Imagenes/cliente.PNG)
 
-1.Inicia sesión
+La carpeta del usuario conectado se encuentra en la carpeta "Archivos" ubicada en la raíz del proyecto y que se muestra en la siguiente imagen:
+
+![Carpeta Archivos](https://github.com/EyleenQ/ProyectoRedesEntregable2/blob/master/Imagenes/localizacionClient.PNG)
+
+1. Inicia sesión
 
 El usuario debe ingresar, su nombre de usuario, contraseña, la dirección del servidor y el puerto(5555).
 Luego selecciona el botón de Conectar.
@@ -31,6 +39,26 @@ Se le mostrara un ventana con el resultado
 De haber algún fallo, se le mostrara que no se pudo iniciar sesión.
 Si la información es correcta, se le mostrara el éxito del inicio de sesión.
 
+2. Guardar, eliminar y modificar archivos
+
+Para guardar un archivo en el servidor el usuario tendrá que agregarlo a la carpeta que se encuentra conectada al servidor.Si el usuario modifica o elimina un archivo en su carpeta, dichos cambios se realizaran automáticamente en su carpeta asociada en el servidor.
+
+Para Usuario y Administrador
+
+La ventana del cliente y el administrador se puede minimizar en la opcion que se marca en rojo en la siguiente imagen
+
+![Minimizar](https://github.com/EyleenQ/ProyectoRedesEntregable2/blob/master/Imagenes/minimizar.PNG)
+
+Cuando se realice dicha acción el sistema se seguirá ejecutando y el icono de la ventana desaparecerá de la barra de tareas.
+
+Para volver a mostrar la ventana que se minimizo se debe seleccionar con clic derecho en la bandeja del sistema el icono de flor que se muestra en la siguiente imagen.
+
+![Icono de flor en la bandeja del sistema](https://github.com/EyleenQ/ProyectoRedesEntregable2/blob/master/Imagenes/icono.png)
+
+Donde aparecerá la opción de "Abrir" y "Salir"
+
+* Seleccionar "Abrir" para volver a mostrar la ventana.
+* Seleccionar "Salir" y se cerrara el proyecto que se este ejecutando.
 
 # Manual de usuario técnico
 
